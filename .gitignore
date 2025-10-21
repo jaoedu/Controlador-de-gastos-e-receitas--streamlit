@@ -1,0 +1,57 @@
+# --- Python base ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.egg-info/
+.eggs/
+.build/
+dist/
+pip-wheel-metadata/
+*.log
+
+# Caches e testes
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/*.yaml  # configs locais opcionais (remova se quiser versionar)
+.streamlit/*.yml
+
+# Dados locais (não versionar)
+*.db
+*.sqlite
+*.sqlite3
+expenses.db
+*.csv
+*.parquet
+
+# Notebooks (checkpoints)
+.ipynb_checkpoints/
+
+# Arquivos temporários
+~$*
+*.tmp
+*.swp
+*.swo
